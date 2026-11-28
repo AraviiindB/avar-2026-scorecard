@@ -1,0 +1,433 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "serialNumber": "urn:uuid:4a5b99be-03f9-5a29-b459-c7ebeccfd7b9",
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:github/AraviiindB/avar-2026-scorecard@1.5.0",
+      "name": "avar-2026-scorecard",
+      "version": "1.5.0",
+      "description": "Single-file software supply chain security posture scorecard (index.html)",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5580b207a2645414c7065afae3d1fea372bf02a8b809ca346d95df75bb32f85d"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://araviiindb.github.io/avar-2026-scorecard/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/AraviiindB/avar-2026-scorecard"
+        }
+      ]
+    },
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "build_app.py",
+          "version": "1.5.0"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/jspdf@4.2.1",
+      "name": "jspdf",
+      "version": "4.2.1",
+      "purl": "pkg:npm/jspdf@4.2.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e6551fcdc32f09d6853b2c5126d18d01d9447e0da618a41a11ebeee0f6c20d54"
+        }
+      ],
+      "description": "Shipped file: dist/jspdf.umd.min.js (hash is of the npm-published file)",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/jspdf/-/jspdf-4.2.1.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "632017caf9e68d36d1e1b1d044bcdec770ae20d0839509c1aa8498ca32704cfdb1f630cbb8a0f3cbb68a525d21831dee85c97bc73837d9a827e6f9627ba1c895"
+            }
+          ]
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/parallax/jsPDF"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "pkg:npm/fflate@0.8.1",
+          "name": "fflate",
+          "version": "0.8.1",
+          "purl": "pkg:npm/fflate@0.8.1",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT"
+              }
+            }
+          ],
+          "description": "Compiled into jspdf.umd.min.js (identified from its source map; version as locked in jsPDF 4.2.1's package-lock.json)",
+          "externalReferences": [
+            {
+              "type": "distribution",
+              "url": "https://registry.npmjs.org/fflate/-/fflate-0.8.1.tgz",
+              "hashes": [
+                {
+                  "alg": "SHA-512",
+                  "content": "fdec4ebc4b9cfbf89a526d74e502223ade0ba4174c4d6b17c6a4741c3177e6fc777e668acf0ef7e788138a50a1e6b93312df166321bffe4bb78779d199dec21d"
+                }
+              ]
+            },
+            {
+              "type": "vcs",
+              "url": "https://github.com/101arrowz/fflate"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "bom-ref": "pkg:npm/fast-png@6.4.0",
+          "name": "fast-png",
+          "version": "6.4.0",
+          "purl": "pkg:npm/fast-png@6.4.0",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT"
+              }
+            }
+          ],
+          "description": "Compiled into jspdf.umd.min.js (identified from its source map; version as locked in jsPDF 4.2.1's package-lock.json)",
+          "externalReferences": [
+            {
+              "type": "distribution",
+              "url": "https://registry.npmjs.org/fast-png/-/fast-png-6.4.0.tgz",
+              "hashes": [
+                {
+                  "alg": "SHA-512",
+                  "content": "900a99ab54e58018d970baf999c37a34fe51bf85767f6db3d3473783cbd1af091caa37abc7b04484f6ce9d608fa9a1d49765d6401250bce4ff15085d313ed7fd"
+                }
+              ]
+            },
+            {
+              "type": "vcs",
+              "url": "https://github.com/image-js/fast-png"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "bom-ref": "pkg:npm/iobuffer@5.4.0",
+          "name": "iobuffer",
+          "version": "5.4.0",
+          "purl": "pkg:npm/iobuffer@5.4.0",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT"
+              }
+            }
+          ],
+          "description": "Compiled into jspdf.umd.min.js (identified from its source map; version as locked in jsPDF 4.2.1's package-lock.json)",
+          "externalReferences": [
+            {
+              "type": "distribution",
+              "url": "https://registry.npmjs.org/iobuffer/-/iobuffer-5.4.0.tgz",
+              "hashes": [
+                {
+                  "alg": "SHA-512",
+                  "content": "0d179b396baa0efc6e9df90d24095cdc8cd620f0f9c55c7050d6c7afbc4a07c13a68b27120f7cd5f70a83098217058e9bfa45642cadc25b821b44c123e826a30"
+                }
+              ]
+            },
+            {
+              "type": "vcs",
+              "url": "https://github.com/image-js/iobuffer"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "bom-ref": "pkg:npm/pako@2.1.0",
+          "name": "pako",
+          "version": "2.1.0",
+          "purl": "pkg:npm/pako@2.1.0",
+          "licenses": [
+            {
+              "expression": "MIT AND Zlib"
+            }
+          ],
+          "description": "Compiled into jspdf.umd.min.js (identified from its source map; version as locked in jsPDF 4.2.1's package-lock.json)",
+          "externalReferences": [
+            {
+              "type": "distribution",
+              "url": "https://registry.npmjs.org/pako/-/pako-2.1.0.tgz",
+              "hashes": [
+                {
+                  "alg": "SHA-512",
+                  "content": "c3e7ae7e26755ae25880f5db57f3cedcd08c11cdf1ab2964287ce9f1bc69d6e5b8a9a48d41493098b2c473790ab1fcfc96957517c1eddd4d429bef52ae8836ba"
+                }
+              ]
+            },
+            {
+              "type": "vcs",
+              "url": "https://github.com/nodeca/pako"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "name": "omggif (GIF decoder, Dean McNamee)",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT"
+              }
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "name": "JPEG encoder (Adobe as3corelib port)",
+          "licenses": [
+            {
+              "license": {
+                "id": "BSD-3-Clause"
+              }
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "name": "WebP decoder (Google libwebp port, Dominik Homberger)",
+          "licenses": [
+            {
+              "expression": "BSD-3-Clause AND MIT"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "name": "BMP decoder (shaozilee)",
+          "licenses": [
+            {
+              "license": {
+                "name": "LicenseRef-no-license-specified"
+              }
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "name": "FileSaver.js (Eli Grey)",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT"
+              }
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "name": "RGB colour parser (Stoyan Stefanov)",
+          "licenses": [
+            {
+              "license": {
+                "name": "LicenseRef-use-it-if-you-like-it"
+              }
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "name": "Unicode bidi engine (Alex Shensis)",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT"
+              }
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "name": "MD5 (Joseph Myers)",
+          "licenses": [
+            {
+              "license": {
+                "name": "LicenseRef-no-license-specified"
+              }
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "name": "PDF encryption (FPDF script 37 port)",
+          "licenses": [
+            {
+              "license": {
+                "name": "LicenseRef-FPDF-permissive"
+              }
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "name": "Standard 14 font metrics (Adobe AFM)",
+          "licenses": [
+            {
+              "license": {
+                "name": "LicenseRef-Adobe-AFM"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/jspdf-autotable@5.0.8",
+      "name": "jspdf-autotable",
+      "version": "5.0.8",
+      "purl": "pkg:npm/jspdf-autotable@5.0.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a65dff2c6a8296b16aff24e69f7683cd7dbaed4a4ec26b507d6840ee27d54649"
+        }
+      ],
+      "description": "Shipped file: dist/jspdf.plugin.autotable.min.js (hash is of the npm-published file)",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/jspdf-autotable/-/jspdf-autotable-5.0.8.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "1f2d3937ceb204eec25c1ae748b3a07bb8b5658a4a1f60e343de22c9b68feef0614889e3bd10600dcf7d9e02b349b48ef0973df1909a965cbc23a9f4b63d9125"
+            }
+          ]
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/simonbengtsson/jsPDF-AutoTable"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:github/AraviiindB/avar-2026-scorecard@1.5.0",
+      "dependsOn": [
+        "pkg:npm/jspdf@4.2.1",
+        "pkg:npm/jspdf-autotable@5.0.8"
+      ]
+    },
+    {
+      "ref": "pkg:npm/jspdf@4.2.1",
+      "dependsOn": [
+        "pkg:npm/fflate@0.8.1",
+        "pkg:npm/fast-png@6.4.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/jspdf-autotable@5.0.8",
+      "dependsOn": [
+        "pkg:npm/jspdf@4.2.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/fflate@0.8.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/fast-png@6.4.0",
+      "dependsOn": [
+        "pkg:npm/iobuffer@5.4.0",
+        "pkg:npm/pako@2.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/iobuffer@5.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/pako@2.1.0",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "bom-ref": "vex:CVE-2026-45820",
+      "id": "CVE-2026-45820",
+      "source": {
+        "name": "GitHub Advisory Database",
+        "url": "https://github.com/advisories/GHSA-px8p-9vwx-vf98"
+      },
+      "references": [
+        {
+          "id": "GHSA-px8p-9vwx-vf98",
+          "source": {
+            "name": "GitHub Advisory Database",
+            "url": "https://github.com/advisories/GHSA-px8p-9vwx-vf98"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "GitHub Advisory Database"
+          },
+          "severity": "medium"
+        }
+      ],
+      "description": "fflate unzipSync can enter an infinite loop when parsing malformed ZIP64 archives (denial of service; fixed in fflate 0.8.3).",
+      "advisories": [
+        {
+          "title": "GHSA-px8p-9vwx-vf98",
+          "url": "https://github.com/advisories/GHSA-px8p-9vwx-vf98"
+        }
+      ],
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "jsPDF 4.2.1 compiles in only fflate's zlib compression code. unzipSync and the ZIP/ZIP64 reader are not in jspdf.umd.min.js: the build checks that none of fflate's ZIP signatures or ZIP error message occur in it. The app never reads ZIP files."
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/fflate@0.8.1"
+        }
+      ]
+    }
+  ]
+}
